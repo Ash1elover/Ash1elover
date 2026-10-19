@@ -33,7 +33,7 @@ ${\textsf{\color{#262345}⤷ Multifandom! If I don't know ur fandom, I'll be go 
 <details>
   <summary> ${\textsf{\color{#66489f}Fictionkins / Simps!}}$</summary>
  
-  ${\textsf{\color{#802b5b}Fictionkins; Wemmbu , Parrotx2 , Furina , Kanade , Bocchi , Cipher , Twixxel , Mizuki}}$
+  ${\textsf{\color{#802b5b}Fictionkins; Wemmbu , Parrotx2 , Furina , Kanade , Bocchi , Cipher , Mizuki}}$
   
   ${\textsf{\color{#aa405b}Simps; Time shadow C , Scar(wuwa) , Anaxa , Acheron , Arlec , Nagito , Sparkle , Nihilux , Hajime , Evernight , The Herta and more !}}$
 </details>
