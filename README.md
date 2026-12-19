@@ -1,3 +1,5 @@
+${\textsf{\color{#974c92}Important: I've taken a break from my studies to work towards getting into my desired school. I don't know if I'll actually get in, so your support would really motivate me}}$
+
 ![İmage alt](https://github.com/Ash1elover/Ash1elover/blob/45113ae915462375efbcb70e9cede166713f50b4/1730e1be4f65038be193912bd0537cd7.jpg)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=PT+Sans&pause=1000&color=513E99&center=true&width=435&lines=A+lost+cause+huh%3F;guess+I'm+nothing+but+a+weapon.)](https://git.io/typing-svg)
